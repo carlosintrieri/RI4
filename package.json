@@ -1,0 +1,10 @@
+{
+    "name": "ri4-modulos",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Exercício RI4 - Construindo Módulos ES6",
+    "main": "main.js",
+    "scripts": {
+        "start": "node main.js"
+    }
+}
